@@ -1,28 +1,26 @@
 # How to Work with Appointments in the ASP.NET Core Scheduler
 
-A quick-start project that shows how to manage appointments in the ASP.NET Core Scheduler control. This project contains simple code to create appointments for the entire day, set up recurring events, make appointments read-only, and block specific time slots.
+A quick-start project demonstrating appointment management in [ASP.NET Core Scheduler](https://www.syncfusion.com/aspnet-core-ui-controls/scheduler), including creating all-day events, recurring appointments, read-only events, and blocking time slots.
 
-Check out this online demo for recurring events in the Syncfusion ASP.NET Core Scheduler control:
-https://ej2.syncfusion.com/aspnetcore/Schedule/RecurrenceEvents#/fluent 
+## Prerequisites
 
-Check out this online demo for blocking date and times in the Syncfusion ASP.NET Core Scheduler control:
-https://ej2.syncfusion.com/aspnetcore/Schedule/BlockEvents#/fluent 
+- Visual Studio 2022 or later
+- .NET 7.0 SDK or later
 
-Refer to the following documentation to work with the appointments in the Syncfusion ASP.NET Core Scheduler control: 
-https://ej2.syncfusion.com/aspnetcore/documentation/schedule/appointments 
+## How to Run This Application
 
-Refer to the following documentation to get started with the Syncfusion ASP.NET Core Scheduler control: 
-https://ej2.syncfusion.com/aspnetcore/documentation/schedule/getting-started
+1. Clone the `how-to-work-with-appointments-in-the-aspdotnet-core-scheduler` repository
+2. Open the project in Visual Studio
+3. Press **F5** to build and run the application
 
-Watch the video to get started with the ASP.NET Core Scheduler control:
-https://www.youtube.com/watch?v=1YVOmjid1Ow 
+## Online Demos
 
-Tutorial video: https://www.syncfusion.com/tutorial-videos  
+- **Recurring Events**: https://ej2.syncfusion.com/aspnetcore/Schedule/RecurrenceEvents#/fluent 
+- **Blocking Dates and Times**: https://ej2.syncfusion.com/aspnetcore/Schedule/BlockEvents#/fluent
 
-## Project pre-requisites
+## Documentation
 
-Make sure that you have the compatible versions of Visual Studio 2022 and .NET 7.0 SDK framework in your machine before starting to work on this project.
-
-### How to run this application?
-
-To run this application, you need to clone the `how-to-work-with-appointments-in-the-aspdotnet-core-scheduler` repository and then press the `F5` key to run the application.
+- **Introduction**: https://ej2.syncfusion.com/aspnetcore/documentation/introduction
+- **Schedule Component**: https://ej2.syncfusion.com/aspnetcore/documentation/schedule/getting-started
+- **Working with Appointments**: https://ej2.syncfusion.com/aspnetcore/documentation/schedule/appointments
+- **Video Tutorial**: https://www.youtube.com/watch?v=1YVOmjid1Ow
