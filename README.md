@@ -1,6 +1,17 @@
 # How to Work with Appointments in the ASP.NET Core Scheduler
 
-A quick-start project demonstrating appointment management in ASP.NET Core Scheduler, including creating all-day events, recurring appointments, read-only events, and blocking time slots.
+A quick-start project demonstrating appointment management in [ASP.NET Core Scheduler](https://www.syncfusion.com/aspnet-core-ui-controls/scheduler), including creating all-day events, recurring appointments, read-only events, and blocking time slots.
+
+## Prerequisites
+
+- Visual Studio 2022 or later
+- .NET 7.0 SDK or later
+
+## How to Run This Application
+
+1. Clone the `how-to-work-with-appointments-in-the-aspdotnet-core-scheduler` repository
+2. Open the project in Visual Studio
+3. Press **F5** to build and run the application
 
 ## Online Demos
 
@@ -13,14 +24,3 @@ A quick-start project demonstrating appointment management in ASP.NET Core Sched
 - **Schedule Component**: https://ej2.syncfusion.com/aspnetcore/documentation/schedule/getting-started
 - **Working with Appointments**: https://ej2.syncfusion.com/aspnetcore/documentation/schedule/appointments
 - **Video Tutorial**: https://www.youtube.com/watch?v=1YVOmjid1Ow
-
-## Prerequisites
-
-- Visual Studio 2022 or later
-- .NET 7.0 SDK or later
-
-## How to Run This Application
-
-1. Clone the `how-to-work-with-appointments-in-the-aspdotnet-core-scheduler` repository
-2. Open the project in Visual Studio
-3. Press **F5** to build and run the application
